@@ -1,0 +1,10 @@
+[
+  {
+    "version": "1.1.0",
+    "date": "2026-12-24",
+    "file": "ClipTube-1.1.0.exe",
+    "sha256": "1e039258e63c28bcc30bf31532836265ea639931b10ef7e6e638398b4260b116",
+    "size": 11106304,
+    "notes": "Parts: turn a whole video into Part 1, 2, 3 and on, cut at full sentences, with part labels.\n\n- Videos are less zoomed in. Choose how much you see, scroll to zoom and drag to move the picture.\n- Mute a clip or just a part of it, clean up voices, and add music that gets quieter while someone speaks.\n- Speed, colour looks, jump zoom, blurred, black or coloured backgrounds.\n- Remove pauses in one click, and split a clip in two.\n- Title at the start, progress line, your @name and your logo.\n- More caption controls: words at a time, letters, text and outline colours, hiding swear words.\n- Long YouTube videos export with far less memory.\n- ClipTube now tells you when there's a new version."
+  }
+]
