@@ -1,0 +1,10 @@
+[
+  {
+    "version": "1.1.0",
+    "date": "2026-12-24",
+    "file": "VFXStudio-1.1.0.exe",
+    "sha256": "0154125ef09fd8c3fb6f9915e5f97d56680bc7c96665ba4448c599ad0daec233",
+    "size": 27498496,
+    "notes": "Movement rebuilt from scratch: walk, jog and sprint in one smooth, continuous motion on R6 and R15, in any direction.\n\n- Every animation is held to that style, and jerky frames are smoothed out by themselves.\n- Characters have the real Roblox R6 and R15 shapes and joints. Switch between them with one click.\n- Swords follow the cut, hands stay on the grip, and feet step instead of sliding.\n- New World panel: 12 grounds, 8 skies, your own colours for ground, sky and light, plus clouds, stars, reflections and haze.\n- No ready-made effects any more. Textures stay, and you can keep your own work in the library.\n- Sound effects, copying movement from a video, and an animation standard you can add your own rules to.\n- Settings for looks, layout, camera, sound and more behind the logo at the top left.\n- The app names whichever AI is connected, and tells you when there's a new version."
+  }
+]
